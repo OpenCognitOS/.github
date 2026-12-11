@@ -17,7 +17,7 @@ Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side — locally, wi
 
 **macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
 
-⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/Panto92/Opencognit)** — it helps others find it.
+⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/OpenCognit/OpenCognit)** — it helps others find it.
 
 
 </div>
@@ -69,4 +69,4 @@ a tool missing in one CLI, outdated decisions in the project memory. One click h
 - **When a limit hits,** another agent takes over the work.
 - **Free:** 4 agents and 2 projects, every feature. **Full version:** €69 once, 12 months of updates, no subscription.
 
-Questions, feedback or a bug? Join us on [Discord](https://discord.gg/xASbhwdaS), open an [issue](https://github.com/Panto92/Opencognit/issues/new/choose) or write to support@opencognit.com.
+Questions, feedback or a bug? Join us on [Discord](https://discord.gg/xASbhwdaS), open an [issue](https://github.com/OpenCognit/OpenCognit/issues/new/choose) or write to support@opencognit.com.
